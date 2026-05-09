@@ -1,0 +1,6 @@
+Resutls :
+Source: A  Destination: F
+The shorttest search Dijkstra : A->B->D->F
+And cost = 23
+The shorttest search BFS : A->B->F
+And cost = 40

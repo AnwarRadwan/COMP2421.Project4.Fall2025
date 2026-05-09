@@ -1,0 +1,3 @@
+E:/Users/DEs/CE/CE_3.1/COMP2421-DATASTRCTURE/Projects/ProjecD4/cmake-build-debug/CMakeFiles/ProjecD4.dir
+E:/Users/DEs/CE/CE_3.1/COMP2421-DATASTRCTURE/Projects/ProjecD4/cmake-build-debug/CMakeFiles/edit_cache.dir
+E:/Users/DEs/CE/CE_3.1/COMP2421-DATASTRCTURE/Projects/ProjecD4/cmake-build-debug/CMakeFiles/rebuild_cache.dir

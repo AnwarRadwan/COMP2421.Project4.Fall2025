@@ -1,0 +1,10 @@
+"C:\Users\al-manar-pc\AppData\Local\Programs\CLion 2025.3.3\bin\cmake\win\x64\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug "-DCMAKE_MAKE_PROGRAM=C:/Users/al-manar-pc/AppData/Local/Programs/CLion 2025.3.3/bin/ninja/win/x64/ninja.exe" -G Ninja -S E:\Users\DEs\CE\CE_3.1\COMP2421-DATASTRCTURE\Projects\ProjecD4 -B E:\Users\DEs\CE\CE_3.1\COMP2421-DATASTRCTURE\Projects\ProjecD4\cmake-build-debug
+-- The C compiler identification is GNU 13.1.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Users/al-manar-pc/AppData/Local/Programs/CLion 2025.3.3/bin/mingw/bin/gcc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (2.9s)
+-- Generating done (0.1s)
+-- Build files have been written to: E:/Users/DEs/CE/CE_3.1/COMP2421-DATASTRCTURE/Projects/ProjecD4/cmake-build-debug
